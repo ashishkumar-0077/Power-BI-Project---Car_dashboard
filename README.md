@@ -65,7 +65,7 @@ images/Car_Dashboard.png
 
 Example:
 
-![Dashboard Preview](images/Car_Dashboard.png)
+
 📂 Project Structure
 Car-Sales-Dashboard/
 │
